@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eliminar Habitación - Hotel Cotopaxi Inn</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light d-flex align-items-center justify-content-center vh-100">
+<div style="max-width: 350px; width: 100%;" class="bg-white p-3 rounded border shadow-sm">
+<h3 class="card-title mb-3 text-dark">¿Confirmar Eliminación?</h3>
+<p class="text-muted mb-4">Habitación {{ habitacion.numero }}</p>
+
+<form method="POST">
+    {% csrf_token %}
+
+        <a href="{% url 'inicio' %}" class="btn btn-secondary px-4">
+            No</a><button type="submit" class="btn btn-danger px-4">Sí</button>
+    </div>
+</form>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
